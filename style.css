@@ -1,0 +1,184 @@
+html, body, h1, h2,
+h3, p, ol, ul, li, a {
+    padding: 0;
+    border: 0;
+    margin: 0;
+}
+
+body {
+    padding: 20px 20px 20px 20px;
+}
+
+h1 {
+    margin: 10px 0 15px 0;
+    color: #7facaa;
+}
+
+h2 {
+     color: #7facaa;
+    margin: 0 0 20px 0 ;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+h3 {
+    margin: 15px 0 15px 0;
+    border-bottom: 1px solid #CCCCCC;
+    padding-bottom: 3px;
+    color: #7facaa;
+}
+
+ul {
+    padding: 0 0 0 50px;
+}
+
+ol {
+    padding: 0 0 0 50px;
+}
+
+.nav {
+    padding-left: 0;
+    text-align: center;
+}
+
+.nav a {
+    color: #0000af;
+    text-decoration: none;
+}
+
+.nav li {
+    display: inline;
+}
+
+.recipes {
+    list-style-type: none;
+    padding: 0;
+}   
+
+.recipes li {
+    border: 1px solid #b56663;
+    padding-left: 15px;
+    margin-bottom: 4px;
+}
+
+.recipes h3 {
+    border-bottom: 0px;
+}
+
+.recipes a {
+    color: #7facaa;
+    text-decoration: none;
+}
+
+body {
+    padding: 0 0 0 0;
+}
+
+.header {
+    padding: 10px 10px 10px 10px;
+    background-color: #b56663;
+}
+
+.header a {
+    color: #ffffff;
+}
+
+.header h1 {
+    color: #ffffff;
+    text-align: center;
+}
+
+.main-content {
+    width: 500px;
+    padding: 20px 20px 20px 20px;
+    border: 1px solid #dddddd;
+    margin: 30px auto 0 auto;
+    background-color: #ffffff;
+}
+.photos{
+    list-style-type: none;
+    padding: 0
+}
+.header img{
+    display: block;
+    margin: 0 auto 0 auto;
+    width: 30%;
+}
+.photos img {
+    width: 30%;
+}
+
+.photos li {
+    display: inline;
+    padding-left: 11px;
+}
+.recipes img{
+    float: left;
+    padding-right: 15px;
+}
+
+body{
+    background-color: #ffffff;
+    background-image: url(images/background.png);
+    background-position: top left;
+    background-repeat: repeat;
+    background-size: 25%;
+
+}
+
+.main-content img {
+    width: 17%;
+}
+.recipes li{
+    background: #ffffff url(images/background.png) top left repeat;
+}
+.featured-image{
+    width: 500px;
+    height: 246px;
+    background: #ffffff url(images/featured-image.jpg)top left no-repeat;
+    background-size: 50%;
+}
+.footer p{
+    color: #aaaaaa;
+    text-align: center;
+    font-weight: bold;
+    font-size: 12px;
+    font-style: italic;
+}
+.main-content p{
+    line-height: 16px;
+}
+.main-content p{
+    line-height: 26px;
+}
+label, input{
+    display: block;
+}
+label{
+    margin-bottom: 10px;
+}
+input{
+    width: 500px;
+    margin-bottom: 25px;
+}
+input[type=submit]{
+    width: 120px;
+    font-size: 30px;
+}
+input[type=text]{
+    border: 2px solid #7facaa;
+    font-size: 25px;
+    padding:7px
+}
+textarea{
+    width: 500px;
+    height: 400px;
+    padding: 7px;
+    border: 2px solid #7facaa;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+input[type=checkbox],label[type=newsletter]{
+    display: inline;
+}
